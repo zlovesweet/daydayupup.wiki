@@ -1,5 +1,7 @@
 # subprocess
+subprocess 模块中两个常用的函数，它们都用于执行外部命令或程序。
 ***
+
 ### subprocess.check_output() 
 是一个简单的方法，用于执行命令并捕获其输出。它返回命令的输出，如果命令执行失败则引发 CalledProcessError。
 
