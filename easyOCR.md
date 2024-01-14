@@ -9,8 +9,10 @@ EasyOCR 是一个python版的文字识别工具。目前支持80中语言的识�
 ## 基本用法：
 ```python
 import easyocr
+import cv2
 ocr = easyocr.Reader(['ch_sim','en']) 
-result = ocr .readtext('1.jpg')
+gray_image = cv2.cvtColor('1.jpg', cv2.COLOR_BGR2GRAY)  # 转换为灰度图,提高文字识别准确率
+result = ocr .readtext(gray_image )
 print(result)
 ```
 
