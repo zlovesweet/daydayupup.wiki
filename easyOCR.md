@@ -1,6 +1,6 @@
-[easyocr官网](https://www.jaided.ai/easyocr/modelhub/)
+**EasyOCR 是一个python版的文字识别工具。目前支持80中语言的识别**
 
-EasyOCR 是一个python版的文字识别工具。目前支持80中语言的识别
+[easyocr官网](https://www.jaided.ai/easyocr/modelhub/)
 ***
 ## 安装easyocr库
 
