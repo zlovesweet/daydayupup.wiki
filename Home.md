@@ -1,5 +1,7 @@
 # Welcome to the daydayupup wiki!
 
+[PyChram](https://www.jetbrains.com/help/pycharm/2023.3/installing-uninstalling-and-reloading-interpreter-paths.html)
+
 [sed教程](https://blog.csdn.net/xu710263124/article/details/119682529)
 
 [模板匹配与特征匹配](https://blog.csdn.net/zhuisui_woxin/article/details/84400439)
