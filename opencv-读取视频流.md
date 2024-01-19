@@ -1,3 +1,4 @@
+```python
 #!/usr/bin/env python
 # coding=utf-8
 import os
@@ -28,3 +29,5 @@ video.release()
 cap.release()
 cv2.destroyAllWindows()
 
+
+```
