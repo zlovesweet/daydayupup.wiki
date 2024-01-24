@@ -1,3 +1,5 @@
+[OpenCV的VideoCapture类的get、set参数列表](https://blog.csdn.net/weixin_47965042/article/details/113359922)
+
 ```python
 #!/usr/bin/env python
 # coding=utf-8
